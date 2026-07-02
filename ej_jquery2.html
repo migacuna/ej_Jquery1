@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muestrario Avanzado de Manipulación - jQuery</title>
+    <link rel="stylesheet" href="./assests/css/style_jq2.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🛠️ Métodos de Manipulación (Parte 2)</h1>
+        <p style="color: #7f8c8d;">Interactúa con cada botón para entender la diferencia exacta entre los métodos.</p>
+
+        <!-- 1. INSERTAR ALREDEDOR (.before y .after) -->
+        <div class="bloque">
+            <h3>1. Insertar Fuera (.before() / .after())</h3>
+            <button id="btn-before">.before() (Antes)</button>
+            <button id="btn-after">.after() (Después)</button>
+            
+            <div class="caja-principal" id="caja-externos">
+                <div style="background: #34495e; color: white; padding: 5px; text-align:center;">Elemento de Referencia</div>
+            </div>
+        </div>
+
+        <!-- 2. INSERTAR ADENTRO (.append y .appendTo) -->
+        <div class="bloque">
+            <h3>2. Insertar Dentro (.append() / .appendTo())</h3>
+            <button id="btn-append">.append()</button>
+            <button id="btn-appendto">.appendTo()</button>
+            
+            <div class="caja-principal" id="contenedor-padre">
+                <!-- Los elementos entrarán aquí al final -->
+                <div class="elemento-hijo">👶 Hijo original ya existente</div>
+            </div>
+        </div>
+
+        <!-- 3. LIMPIAR Y LEER (.empty y .hasClass) -->
+        <div class="bloque">
+            <h3>3. Vaciar y Comprobar (.empty() / .hasClass() / .css())</h3>
+            <button id="btn-css">.css() (Alternar Color)</button>
+            <button id="btn-hasclass">.hasClass() ?</button>
+            <button id="btn-empty" class="btn-peligro">.empty() (Vaciar)</button>
+            
+            <div class="caja-principal" id="caja-limpieza">
+                <p>Texto 1 dentro de la caja</p>
+                <p>Texto 2 dentro de la caja</p>
+            </div>
+        </div>
+
+        <!-- 4. RETIRAR MANTENIENDO EVENTOS (.detach) -->
+        <div class="bloque">
+            <h3>4. Quitar sin perder Datos (.detach())</h3>
+            <p style="font-size:13px; color:#7f8c8d;">Prueba primero el botón azul (tiene un evento clic guardado), luego despégalo y muévelo de zona.</p>
+            <button id="btn-probar-clic" class="btn-alerta">¡Tengo un evento Click!</button>
+            <br><br>
+            <button id="btn-detach">1. .detach() del lugar original</button>
+            <button id="btn-reubicar">2. Insertar en Zona Destino</button>
+            
+            <div id="zona-destino">
+                <strong>Zona de Destino:</strong>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="./assests/js/jquery2.js"></script>
+    
+</body>
+</html>

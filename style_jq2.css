@@ -1,0 +1,100 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    padding: 20px;
+}
+
+.container {
+    max-width: 650px;
+    margin: 0 auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.bloque {
+    border-bottom: 2px solid #eee;
+    padding: 20px 0;
+}
+
+.bloque:last-child {
+    border-bottom: none;
+}
+
+h3 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    font-size: 13px;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.btn-peligro {
+    background-color: #e74c3c;
+}
+
+.btn-peligro:hover {
+    background-color: #c0392b;
+}
+
+.btn-alerta {
+    background-color: #f39c12;
+}
+
+.btn-alerta:hover {
+    background-color: #d35400;
+}
+
+/* Elementos de prueba */
+.caja-principal {
+    background-color: #e8f4f8;
+    border: 2px dashed #3498db;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 4px;
+}
+
+.elemento-hijo {
+    background-color: #fff;
+    border: 1px solid #bdc3c7;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 3px;
+}
+
+.borde-especial {
+    border: 3px solid #27ae60 !important;
+}
+
+.bloque-externo {
+    background-color: #ffeaa7;
+    padding: 5px;
+    font-size: 12px;
+    text-align: center;
+    margin: 5px 0;
+    border-radius: 3px;
+}
+
+#zona-destino {
+    background-color: #dfe6e9;
+    border: 2px dotted #636e72;
+    padding: 10px;
+    margin-top: 10px;
+    min-height: 40px;
+    border-radius: 4px;
+}
